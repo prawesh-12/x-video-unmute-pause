@@ -1,16 +1,13 @@
-## Note:
-> To make this README.md ai tool/ai assistant (github copilot) was used. This chrome extension is handwritten from scratch and no ai tool was used on content.js and manifest.json.
----
-# 🎧 X.com Video Unmute & Pause
+# X.com (formerly Twitter) Video Unmute & Pause
 
- Control x.com videos using your keyboard, no mouse needed.
+- Control x.com videos using your keyboard, no mouse needed.
 
 ---
 ### By default, this extension unmutes all videos on X.com (Twitter).
 
 ---
 
-## ⌨️ Keyboard Shortcuts
+## Keyboard Shortcuts
 
 | Key | Action |
 |-----|--------|
@@ -21,7 +18,7 @@
 
 ---
 
-## 📦 Installation (Developer Mode)
+## Installation (Developer Mode)
 
 1. Download or clone this repository:
 2. Go to `chrome://extensions/`
@@ -32,7 +29,7 @@
 
 ---
 
-## 🖥️ Preview
+## Preview
 
 <p align="center">
   <img src="assets/preview.gif" width="600">
@@ -40,7 +37,7 @@
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```bash
 x-video-unmute-pause/
@@ -57,8 +54,8 @@ x-video-unmute-pause/
 
 
 ---
-## 📜 License
+## License
 
-This project is licensed under the **MIT License** free for personal & commercial use.
+This project is licensed under the **MIT License**.
 
 ---
