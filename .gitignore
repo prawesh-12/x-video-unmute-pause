@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Packed extension builds and signing keys (never commit a .pem)
+*.zip
+*.crx
+*.pem
+
+# Secrets and local env
+.env
+.env.*
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+*.log
+
+# Demo video project (source files used to make the video). The final video is in assets/.
+demo-video/
