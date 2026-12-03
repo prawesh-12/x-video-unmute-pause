@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icons/icon128.png" width="96" alt="">
+  <img src="extension/icons/icon128.png" width="96" alt="">
 </p>
 
 <h1 align="center">X Video Pause &amp; Unmute</h1>
@@ -58,19 +58,22 @@ The extension isn't in the Chrome Web Store yet, so you install it in developer 
    ```
 2. Open `chrome://extensions`. In Brave, open `brave://extensions`. In Edge, open `edge://extensions`.
 3. Turn on **Developer mode** in the top right corner.
-4. Click **Load unpacked** and select the project folder.
+4. Click **Load unpacked** and select the `extension` folder inside the project folder.
 5. Reload any open x.com tabs.
 
 To update the extension, run `git pull` or download the zip file again. Then click the reload button on the extension's card in `chrome://extensions`.
+
+If you installed a version from before December 2026, you loaded the whole project folder. Remove that copy in `chrome://extensions`, then load the `extension` folder.
 
 ## Project structure
 
 ```
 x-video-unmute-pause/
-├── manifest.json     # tells the browser which sites the extension runs on
-├── content.js        # the code that runs on x.com
-├── icons/            # the extension icon in 16, 48 and 128 pixel sizes
-└── assets/           # the demo video, GIF and thumbnail
+├── extension/            # the folder you load in the browser
+│   ├── manifest.json     # tells the browser which sites the extension runs on
+│   ├── content.js        # the code that runs on x.com
+│   └── icons/            # the extension icon in 16, 48 and 128 pixel sizes
+└── assets/               # the demo video and GIF for this README
 ```
 
 ## Contributing
