@@ -1,15 +1,8 @@
 {
   "manifest_version": 3,
   "name": "X.com Video Pause & Unmute",
-  "version": "1.1",
+  "version": "1.2",
   "description": "Keyboard controls for X.com videos. Press 'U' to toggle mute/unmute and 'Y' to pause/play the most visible video.",
-  "permissions": [],
-  "host_permissions": [
-    "https://x.com/*",
-    "https://*.x.com/*",
-    "https://twitter.com/*",
-    "https://*.twitter.com/*"
-  ],
   "content_scripts": [
     {
       "matches": [
@@ -21,7 +14,7 @@
       "js": [
         "content.js"
       ],
-      "run_at": "document_idle"
+      "run_at": "document_start"
     }
   ],
   "icons": {
